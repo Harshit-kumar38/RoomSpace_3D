@@ -1,0 +1,6 @@
+{
+  "name": "RoomScape 3D",
+  "description": "Interactive 2D and 3D interior design, room planning studio, and Computer Graphics & Multimedia algorithm laboratory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
